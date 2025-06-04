@@ -1,10 +1,15 @@
 ---
-name: Pull Request
-about: Plantilla para enviar nuevas funcionalidades o correcciones de errores.
-title: 'feat: [Breve descripción de la funcionalidad/cambio]'
-labels: ''
-assignees: ''
+# Establecer Convenciones de Nomenclatura
 
+## Ramas: Utiliza un formato descriptivo, por ejemplo:
+* feature/nombre-de-la-funcionalidad
+* bugfix/descripcion-del-bug
+* refactor/nombre-del-refactor
+
+## Pull Requests: El título debe ser conciso y elocuente. Puedes incluir el tipo de cambio y una breve descripción:
+* feat: Implementar autenticación de usuarios
+* fix: Corregir error de paginación en listado
+* docs: Actualizar README con instrucciones de instalación
 ---
 
 ## 🚀 Descripción del Cambio
