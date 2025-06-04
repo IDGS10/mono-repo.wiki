@@ -1,4 +1,4 @@
-# Politicas y how to do 
+# How to do 
 
 1. **Antes de empezar a trabajar:**
    ```bash
