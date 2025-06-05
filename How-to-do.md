@@ -89,6 +89,7 @@ git commit -m "feat: implementado botón de login con Google"
 - `refactor`: mejora de código sin cambiar funcionalidad
 - `test`: añadir o corregir pruebas
 - `chore`: tareas de mantenimiento
+- `initial`: para cosas iniciales como primer template etc ..
 
 ### 🔄 2. Mantener tu rama actualizada
 
